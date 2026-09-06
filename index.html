@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html dir="rtl" lang="ar">
 <head>
 <meta charset="utf-8"/>
@@ -131,12 +130,10 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <button class="tab" onclick="switchTab('training',this)">🎓 Training</button>
 <button class="tab" onclick="switchTab('bizready',this)">🚀 Biz Ready</button>
 <button class="tab" onclick="switchTab('activation',this)">⚡ Activation F/U</button>
-<button class="tab" onclick="switchTab('retention',this)">💚 Retention</button>
-<button class="tab" onclick="switchTab('cases',this)">⚠️ Cases</button>
 <button class="tab" onclick="switchTab('reactivation',this)">🔄 Reactivation</button>
-<button class="tab" onclick="switchTab('nps',this)">⭐ NPS</button>
+<button class="tab" onclick="switchTab('cases',this)">⚠️ Cases</button>
 <button class="tab" onclick="switchTab('grubtech',this)">🍽️ Grubtech</button>
-<button class="tab" onclick="switchTab('qbr',this)">📊 QBR</button>
+<button class="tab" onclick="switchTab('nps',this)">⭐ NPS</button>
 </div>
 <div class="content">
 <!-- ══════════════════════════════════════════════
@@ -157,16 +154,16 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
     <div class="items">
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">السؤال عن جاهزية النشاط<span class="item-hint">«النشاط جاهز ولا لسه قيد التجهيز؟»</span></div></div>
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">فهم نوع النشاط والمنتجات والفروع<span class="item-hint">«وش طبيعة نشاطك؟ عندك فروع؟»</span></div></div>
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">طلب تحميل تطبيق "مساعد" — مساعد رواء الذكي للتاجر (متوفر لأندرويد و iOS)<span class="item-hint">«بنحتاج منك تحمّل تطبيق "مساعد" على جوالك، متوفر أندرويد و iOS»</span></div></div>
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">توجيه العميل لرابطي التدريب ورفع المنتجات اللي بيوصلوه على الواتساب من تطبيق مساعد<span class="item-hint">«بيوصلك عبر الواتساب رابط لجدولة التدريب ورابط لرفع منتجاتك من تطبيق مساعد» — ولو احتاج تحجز له تدريب مباشر أو ترسله تفاصيل أكثر عن المنتجات وقوالبها، اعمل ذلك</span></div></div>
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">إرسال قنوات التواصل الرسمية وأوقات الدوام<span class="item-hint">«أرسلتلك ع الواتس من رقمنا، اذا ممكن تتاكد وترد بأي شي »</span></div></div>
-      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">إرسال قالب رفع المنتجات وشرح طريقة تعبئته<span class="item-hint">«أرسلتلك القالب، ضيف فيه المنتجات وباركوداتها والأسعار والتكلفة والكميات »</span></div></div>
-      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">عرض خيارات التدريب<span class="item-hint">«تبي تسجل في دورة أو تحضر التدريب المسجل؟»</span></div></div>
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تحديد موعد واضح للتواصل القادم<span class="item-hint">«نتواصل يوم [كذا] بنفس الوقت؟»</span></div></div>
     </div>
   </div>
   <div class="section">
     <div class="section-head"><span class="section-icon">💳</span><span class="section-title">RewaaPay — إذا عنده Deal مدفوعات</span></div>
     <div class="items">
-      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات ورفع مستنداته من خلال تطبيق مساعد لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
     </div>
   </div>
   <div class="section">
@@ -182,7 +179,9 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
   <div class="after-call">
     <div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
     <div class="after-items">
+      <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">أضف الـ Tag المناسب للمكالمة من قائمة Tags</span></div>
       <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
+      <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Sentiment Main Reason / Sub Reason</span></div>
       <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Substage بناءً على نتيجة المكالمة</span></div>
       <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج العميل موعد ثاني؟ <strong>لا تنسى التاسك 📅</strong></span></div>
       <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج متابعة مع قسم آخر؟ <strong>لا تنسى ترفع كيس 📋</strong></span></div>
@@ -193,6 +192,10 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
     <div class="reminder alert"><span class="reminder-icon">⚠️</span>ما رد العميل؟ أرسل رسالة Open CX وتواصل معه مرة أخرى في اليوم التالي</div>
   </div></div>
   <button class="reset-btn" onclick="resetPanel('handover')">🔄 إعادة تعيين</button>
+  <a class="file-card" href="https://fyousef-2023.github.io/CSM_Stages/" target="_blank">
+  <span>🗺️</span>
+  <span>لمعرفة تفاصيل هذه المرحلة راجع مصدر مراحل التفعيل</span>
+</a>
 </div>
 
 <!-- ══════════════════════════════════════════════
@@ -211,18 +214,18 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
   <div class="section">
     <div class="section-head"><span class="section-icon">📦</span><span class="section-title">نقاط مرحلة Inventory Checkup</span></div>
     <div class="items">
-      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التحقق من وصول قالب المنتجات للعميل<span class="item-hint">«وصلك القالب اللي أرسلناه؟»</span></div></div>
-      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">هل بدأ العميل بتعبئة القالب؟ ما العوائق؟<span class="item-hint">«بدأت تعبيه؟ في شي وقفك؟»</span></div></div>
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التحقق من وصول رابط رفع المنتجات من تطبيق مساعد<span class="item-hint">«وصلك رابط رفع المنتجات اللي أرسلناه من تطبيق مساعد؟»</span></div></div>
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">هل بدأ العميل برفع منتجاته؟ ما العوائق؟<span class="item-hint">«بدأت ترفع منتجاتك؟ في شي وقفك؟ لو تحتاج أي توضيح أنا موجود»</span></div></div>
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شرح طريقة إضافة الباركود والتكلفة<span class="item-hint">«الباركود في عمود SKU، والتكلفة مهمة للربحية»</span></div></div>
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">هل الأسعار شاملة الضريبة أم لا؟<span class="item-hint">«الأسعار شاملة الضريبة ولا بدونها؟»</span></div></div>
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">هل عنده منتجات تبغية / موزونة / ربط إلكتروني؟<span class="item-hint">«عندك منتجات تبغ أو بالوزن؟»</span></div></div>
-      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تحديد موعد استلام القالب المكتمل<span class="item-hint">« القالب يكون جاهز يوم [كذا]؟»</span></div></div>
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تحديد موعد الانتهاء من رفع المنتجات<span class="item-hint">«رفع المنتجات بيخلص يوم [كذا]؟»</span></div></div>
     </div>
   </div>
   <div class="section">
     <div class="section-head"><span class="section-icon">💳</span><span class="section-title">RewaaPay — إذا عنده Deal مدفوعات</span></div>
     <div class="items">
-      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات ورفع مستنداته من خلال تطبيق مساعد لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
     </div>
   </div>
   <div class="section">
@@ -238,7 +241,9 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
   <div class="after-call">
     <div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
     <div class="after-items">
+      <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">أضف الـ Tag المناسب للمكالمة من قائمة Tags</span></div>
       <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
+      <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Sentiment Main Reason / Sub Reason</span></div>
       <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Substage</span></div>
       <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج العميل موعد ثاني؟ <strong>لا تنسى التاسك 📅</strong></span></div>
       <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج متابعة مع قسم آخر؟ <strong>لا تنسى ترفع كيس 📋</strong></span></div>
@@ -246,6 +251,10 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
     </div>
   </div>
   <button class="reset-btn" onclick="resetPanel('inventory')">🔄 إعادة تعيين</button>
+  <a class="file-card" href="https://fyousef-2023.github.io/CSM_Stages/" target="_blank">
+  <span>🗺️</span>
+  <span>لمعرفة تفاصيل هذه المرحلة راجع مصدر مراحل التفعيل</span>
+</a>
 </div>
 
 <!-- ══════════════════════════════════════════════
@@ -274,7 +283,7 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
   <div class="section">
     <div class="section-head"><span class="section-icon">💳</span><span class="section-title">RewaaPay — إذا عنده Deal مدفوعات</span></div>
     <div class="items">
-      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات ورفع مستنداته من خلال تطبيق مساعد لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
     </div>
   </div>
 <div class="section">
@@ -290,7 +299,9 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="after-call">
 <div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
 <div class="after-items">
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">أضف الـ Tag المناسب للمكالمة من قائمة Tags</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Sentiment Main Reason / Sub Reason</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Substage</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج العميل موعد ثاني؟ <strong>لا تنسى التاسك 📅</strong></span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج متابعة مع قسم آخر؟ <strong>لا تنسى ترفع كيس 📋</strong></span></div>
@@ -298,6 +309,10 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 </div>
 </div>
 <button class="reset-btn" onclick="resetPanel('training')">🔄 إعادة تعيين</button>
+  <a class="file-card" href="https://fyousef-2023.github.io/CSM_Stages/" target="_blank">
+  <span>🗺️</span>
+  <span>لمعرفة تفاصيل هذه المرحلة راجع مصدر مراحل التفعيل</span>
+</a>
 </div>
 <!-- ══════════════════════════════════════════════
      BUSINESS READINESS
@@ -326,7 +341,7 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
   <div class="section">
     <div class="section-head"><span class="section-icon">💳</span><span class="section-title">RewaaPay — إذا عنده Deal مدفوعات</span></div>
     <div class="items">
-      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات ورفع مستنداته من خلال تطبيق مساعد لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
     </div>
   </div>
 <div class="section">
@@ -342,7 +357,9 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="after-call">
 <div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
 <div class="after-items">
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">أضف الـ Tag المناسب للمكالمة من قائمة Tags</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Sentiment Main Reason / Sub Reason</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Substage</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج العميل موعد ثاني؟ <strong>لا تنسى التاسك 📅</strong></span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج متابعة مع قسم آخر؟ <strong>لا تنسى ترفع كيس 📋</strong></span></div>
@@ -351,6 +368,10 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 </div>
 
 <button class="reset-btn" onclick="resetPanel('bizready')">🔄 إعادة تعيين</button>
+  <a class="file-card" href="https://fyousef-2023.github.io/CSM_Stages/" target="_blank">
+  <span>🗺️</span>
+  <span>لمعرفة تفاصيل هذه المرحلة راجع مصدر مراحل التفعيل</span>
+</a>
 </div>
 <!-- ══════════════════════════════════════════════
      ACTIVATION FOLLOW-UP
@@ -370,7 +391,7 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="items">
 <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">هل النشاط قائم؟ متى متوقع الانطلاق؟<span class="item-hint">«النشاط فتح؟ ولا لسه؟ متى تتوقع؟»</span></div></div>
 <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تحديد العوائق التي تمنع التفعيل<span class="item-hint">«في شي وقفك؟ نشوف كيف نساعدك»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">هل ملف المنتجات جاهز؟ إذا لا — أرسل القالب<span class="item-hint">«القالب اتعبّى؟ لو لا أرسلك القالب من جديد»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">هل رفع منتجاته؟ إذا لا — أكد على رابط رفع المنتجات من تطبيق مساعد<span class="item-hint">«ما رفعت منتجاتك بعد؟ تأكد وصلك رابط الرفع من تطبيق مساعد، ولو تحتاج أي توضيح أنا موجود»</span></div></div>
 <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">دفع العميل نحو الخطوة التالية بوضوح<span class="item-hint">«خلني أساعدك فيها لان اشتراككم فعال وأبيك تستفيد منه »</span></div></div>
 <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التنسيق مع الأقسام الداخلية لتسريع المسار<span class="item-hint">«بتابع مع الفريق الداخلي وأرد عليك»</span></div></div>
 <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تحديد موعد المتابعة القادم<span class="item-hint">«نتواصل يوم [كذا]؟»</span></div></div>
@@ -379,7 +400,7 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
   <div class="section">
     <div class="section-head"><span class="section-icon">💳</span><span class="section-title">RewaaPay — إذا عنده Deal مدفوعات</span></div>
     <div class="items">
-      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات ورفع مستنداته من خلال تطبيق مساعد لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
     </div>
   </div>
 <div class="section">
@@ -395,7 +416,9 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="after-call">
 <div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
 <div class="after-items">
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">أضف الـ Tag المناسب للمكالمة من قائمة Tags</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Sentiment Main Reason / Sub Reason</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Substage بناءً على وضع العميل الفعلي</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج العميل موعد ثاني؟ <strong>لا تنسى التاسك 📅</strong></span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج متابعة مع قسم آخر؟ <strong>لا تنسى ترفع كيس 📋</strong></span></div>
@@ -406,116 +429,9 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="reminder alert"><span class="reminder-icon">⚠️</span>ما رد العميل؟ أرسل رسالة Open CX وحدد موعد قادم</div>
 </div></div>
 <button class="reset-btn" onclick="resetPanel('activation')">🔄 إعادة تعيين</button>
-</div>
-<!-- ══════════════════════════════════════════════
-     RETENTION
-══════════════════════════════════════════════ -->
-<div class="stage-panel" id="panel-retention">
-<div class="section">
-<div class="section-head"><span class="section-icon">👋</span><span class="section-title">الافتتاحية</span><span class="section-badge">ثابت</span></div>
-<div class="items">
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">السلام والترحيب باسم العميل<span class="item-hint">«السلام عليكم، حياك الله»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التعريف بالنفس<span class="item-hint">«معك [الاسم] مدير حسابك في رِواء»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">سؤال العميل عن حاله<span class="item-hint">«عساك بخير، كيف الأحوال؟»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التأكد أن الوقت مناسب<span class="item-hint">«وقتك يسمح؟ الله يعافيك»</span></div></div>
-</div>
-</div>
-<div class="section">
-<div class="section-head"><span class="section-icon">💚</span><span class="section-title">نقاط متابعة Retention</span></div>
-<div class="items">
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">مراجعة مستوى Maturity الحالي للعميل<span class="item-hint">«شايف إن الفريق مستفيد من النظام بشكل كافي؟»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تحديد أسباب انخفاض الاستخدام أو عدم الرضا<span class="item-hint">«في شي خلاكم ما تستخدمونه بشكل يومي؟»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تقديم قيمة واضحة ومعالجة مخاوف العميل<span class="item-hint">«خلني أوضح لك كيف النظام يوفر عليك وقت وجهد»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">السعي لرفع مستوى الاستخدام للمستوى التالي<span class="item-hint">«نقدر نرفع استفادتك خطوة؟»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تسجيل أسباب الرفض إن وُجدت<span class="item-hint">«فاهم، بسجل ملاحظاتك عندنا»</span></div></div>
-</div>
-</div>
-  <div class="section">
-    <div class="section-head"><span class="section-icon">💳</span><span class="section-title">RewaaPay — إذا عنده Deal مدفوعات</span></div>
-    <div class="items">
-      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
-    </div>
-  </div>
-<div class="section">
-<div class="section-head"><span class="section-icon">✅</span><span class="section-title">الإغلاق</span><span class="section-badge">ثابت</span></div>
-<div class="items">
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التأكد أن كل شي واضح للعميل<span class="item-hint">«واضح كل شي؟ في أي شي محتاج توضيح؟»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">العميل شيك على رسالة الواتساب ورد عليها<span class="item-hint">«أرسلتلك رسالة واتساب، لو تتأكد وصلتك»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">«تحتاج مساعدة في أي شي ثاني؟»<span class="item-hint">«في أي شي ثاني أقدر أساعدك فيه؟»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تذكير بقنوات التواصل وأوقات الدوام<span class="item-hint">«تقدر تتواصل معنا أي وقت ----»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التحية والإغلاق الاحترافي<span class="item-hint">«في أمان الله»</span></div></div>
-</div>
-</div>
-<div class="after-call">
-<div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
-<div class="after-items">
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Substage</span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج العميل موعد ثاني؟ <strong>لا تنسى التاسك 📅</strong></span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج متابعة مع قسم آخر؟ <strong>لا تنسى ترفع كيس 📋</strong></span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج تصعيد؟ <strong>لا تنسى ترسل لمديرك 🔺</strong></span></div>
-</div>
-</div>
-<button class="reset-btn" onclick="resetPanel('retention')">🔄 إعادة تعيين</button>
-</div>
-<!-- ══════════════════════════════════════════════
-     CASES
-══════════════════════════════════════════════ -->
-<div class="stage-panel" id="panel-cases">
-<div class="section">
-<div class="section-head"><span class="section-icon">👋</span><span class="section-title">الافتتاحية</span><span class="section-badge">ثابت</span></div>
-<div class="items">
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">السلام والترحيب باسم العميل<span class="item-hint">«السلام عليكم، حياك الله»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التعريف بالنفس<span class="item-hint">«معك [الاسم] مدير حسابك في رِواء»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">سؤال العميل عن حاله<span class="item-hint">«عساك بخير، كيف الأحوال؟»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التأكد أن الوقت مناسب<span class="item-hint">«وقتك يسمح؟ الله يعافيك»</span></div></div>
-</div>
-</div>
-<div class="section">
-<div class="section-head"><span class="section-icon">⚠️</span><span class="section-title">نقاط متابعة الكيس</span></div>
-<div class="items">
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">فهم الكيس وحالته الحالية<span class="item-hint">«وصلني طلبك، خلني أفهم الموضوع زين»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">الإلمام بمرحلة العميل وسياق حسابه<span class="item-hint">«شايف وضعك في النظام، أنت في مرحلة [كذا]»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">معالجة الكيس بخطوات واضحة وصحيحة<span class="item-hint">«الخطوة الجاية كذا وكذا، أنا أتكفل»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التنسيق الداخلي أو إعادة التوجيه عند الحاجة<span class="item-hint">«بحوّله للقسم المختص وأتابع معك»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التأكد أن رسالة «هل تم مساعدتك؟» وصلت ورد عليها<span class="item-hint">«بتوصلك رسالة تقيّم فيها خدمتنا، يسعدنا ردك»</span></div></div>
-</div>
-</div>
-   <div class="section">
-    <div class="section-head"><span class="section-icon">💳</span><span class="section-title">RewaaPay — إذا الكيس يخص Deal مدفوعات</span></div>
-    <div class="items">
-      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
-    </div>
-      </div>
-<div class="section">
-<div class="section-head"><span class="section-icon">✅</span><span class="section-title">الإغلاق</span><span class="section-badge">ثابت</span></div>
-<div class="items">
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التأكد أن كل شي واضح للعميل<span class="item-hint">«واضح كل شي؟ في أي شي محتاج توضيح؟»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">العميل شيك على رسالة الواتساب ورد عليها<span class="item-hint">«أرسلتلك رسالة واتساب، لو تتأكد وصلتك»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">«تحتاج مساعدة في أي شي ثاني؟»<span class="item-hint">«في أي شي ثاني أقدر أساعدك فيه؟»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تذكير بقنوات التواصل وأوقات الدوام<span class="item-hint">«تقدر تتواصل معنا أي وقت ----»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التحية والإغلاق الاحترافي<span class="item-hint">«في أمان الله»</span></div></div>
-</div>
-</div>
-<div class="after-call">
-<div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
-<div class="after-items">
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث حالة الكيس (Status) بشكل صحيح</span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Substage, «الكيس مرتبط بعميلك — لا تنسى تشيك على مرحلته وتحدّثها وانت تتابع معه»</span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج العميل موعد ثاني؟ <strong>لا تنسى التاسك 📅</strong></span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج متابعة مع قسم آخر؟ <strong>لا تنسى ترفع كيس 📋</strong></span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج تصعيد؟ <strong>لا تنسى ترسل لمديرك 🔺</strong></span></div>
-</div>
-</div>
-<div class="section"><div class="reminders">
-<div class="reminder info"><span class="reminder-icon">💡</span>كيس New أو Open؟ تصرّف فوراً — لا تتأخر</div>
-<div class="reminder alert"><span class="reminder-icon">⚠️</span>3 محاولات بدون رد؟ أغلق الكيس وسجّل السبب</div>
-</div></div>
-<button class="reset-btn" onclick="resetPanel('cases')">🔄 إعادة تعيين</button>
-  <a class="file-card" href="https://docs.google.com/document/d/1lTAKOE3PLHrepW5e-u-gQhquvULPt5uQ5hIDA5ltFAg/edit?usp=sharing" target="_blank">
-  <span>📘</span>
-  <span>لمزيد من المعلومات راجع دليل آلية التعامل مع الكيسات  </span>
+  <a class="file-card" href="https://fyousef-2023.github.io/CSM_Stages/" target="_blank">
+  <span>🗺️</span>
+  <span>لمعرفة تفاصيل هذه المرحلة راجع مصدر مراحل التفعيل</span>
 </a>
 </div>
 <!-- ══════════════════════════════════════════════
@@ -555,7 +471,9 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="after-call">
 <div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
 <div class="after-items">
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">أضف الـ Tag المناسب للمكالمة من قائمة Tags</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Sentiment Main Reason / Sub Reason</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Substage بناءً على استجابة العميل</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج العميل موعد ثاني؟ <strong>لا تنسى التاسك 📅</strong></span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج متابعة مع قسم آخر؟ <strong>لا تنسى ترفع كيس 📋</strong></span></div>
@@ -567,6 +485,121 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="reminder warn"><span class="reminder-icon">💡</span>ما رد؟ أرسل رسالة Open CX وحدد موعد قادم</div>
 </div></div>
 <button class="reset-btn" onclick="resetPanel('reactivation')">🔄 إعادة تعيين</button>
+</div>
+<!-- ══════════════════════════════════════════════
+     CASES
+══════════════════════════════════════════════ -->
+<div class="stage-panel" id="panel-cases">
+<div class="section">
+<div class="section-head"><span class="section-icon">👋</span><span class="section-title">الافتتاحية</span><span class="section-badge">ثابت</span></div>
+<div class="items">
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">السلام والترحيب باسم العميل<span class="item-hint">«السلام عليكم، حياك الله»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التعريف بالنفس<span class="item-hint">«معك [الاسم] مدير حسابك في رِواء»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">سؤال العميل عن حاله<span class="item-hint">«عساك بخير، كيف الأحوال؟»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التأكد أن الوقت مناسب<span class="item-hint">«وقتك يسمح؟ الله يعافيك»</span></div></div>
+</div>
+</div>
+<div class="section">
+<div class="section-head"><span class="section-icon">⚠️</span><span class="section-title">نقاط متابعة الكيس</span></div>
+<div class="items">
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">فهم الكيس وحالته الحالية<span class="item-hint">«وصلني طلبك، خلني أفهم الموضوع زين»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">الإلمام بمرحلة العميل وسياق حسابه<span class="item-hint">«شايف وضعك في النظام، أنت في مرحلة [كذا]»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">معالجة الكيس بخطوات واضحة وصحيحة<span class="item-hint">«الخطوة الجاية كذا وكذا، أنا أتكفل»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التنسيق الداخلي أو إعادة التوجيه عند الحاجة<span class="item-hint">«بحوّله للقسم المختص وأتابع معك»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التأكد أن رسالة «هل تم مساعدتك؟» وصلت ورد عليها<span class="item-hint">«بتوصلك رسالة تقيّم فيها خدمتنا، يسعدنا ردك»</span></div></div>
+</div>
+</div>
+   <div class="section">
+    <div class="section-head"><span class="section-icon">💳</span><span class="section-title">RewaaPay — إذا الكيس يخص Deal مدفوعات</span></div>
+    <div class="items">
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات ورفع مستنداته من خلال تطبيق مساعد لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
+    </div>
+      </div>
+<div class="section">
+<div class="section-head"><span class="section-icon">✅</span><span class="section-title">الإغلاق</span><span class="section-badge">ثابت</span></div>
+<div class="items">
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التأكد أن كل شي واضح للعميل<span class="item-hint">«واضح كل شي؟ في أي شي محتاج توضيح؟»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">العميل شيك على رسالة الواتساب ورد عليها<span class="item-hint">«أرسلتلك رسالة واتساب، لو تتأكد وصلتك»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">«تحتاج مساعدة في أي شي ثاني؟»<span class="item-hint">«في أي شي ثاني أقدر أساعدك فيه؟»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تذكير بقنوات التواصل وأوقات الدوام<span class="item-hint">«تقدر تتواصل معنا أي وقت ----»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التحية والإغلاق الاحترافي<span class="item-hint">«في أمان الله»</span></div></div>
+</div>
+</div>
+<div class="after-call">
+<div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
+<div class="after-items">
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">أضف الـ Tag المناسب للمكالمة من قائمة Tags</span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Sentiment Main Reason / Sub Reason</span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث حالة الكيس (Status) بشكل صحيح</span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Substage, «الكيس مرتبط بعميلك — لا تنسى تشيك على مرحلته وتحدّثها وانت تتابع معه»</span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج العميل موعد ثاني؟ <strong>لا تنسى التاسك 📅</strong></span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج متابعة مع قسم آخر؟ <strong>لا تنسى ترفع كيس 📋</strong></span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج تصعيد؟ <strong>لا تنسى ترسل لمديرك 🔺</strong></span></div>
+</div>
+</div>
+<div class="section"><div class="reminders">
+<div class="reminder info"><span class="reminder-icon">💡</span>كيس New أو Open؟ تصرّف فوراً — لا تتأخر</div>
+<div class="reminder alert"><span class="reminder-icon">⚠️</span>3 محاولات بدون رد؟ أغلق الكيس وسجّل السبب</div>
+</div></div>
+<button class="reset-btn" onclick="resetPanel('cases')">🔄 إعادة تعيين</button>
+  <a class="file-card" href="https://fyousef-2023.github.io/CasesV2/" target="_blank">
+  <span>📘</span>
+  <span>لمزيد من المعلومات راجع دليل آلية التعامل مع الكيسات  </span>
+</a>
+</div>
+<!-- ══════════════════════════════════════════════
+     GRUBTECH
+══════════════════════════════════════════════ -->
+<div class="stage-panel" id="panel-grubtech">
+<div class="section">
+<div class="section-head"><span class="section-icon">👋</span><span class="section-title">الافتتاحية</span><span class="section-badge">ثابت</span></div>
+<div class="items">
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">السلام والترحيب باسم العميل<span class="item-hint">«السلام عليكم، حياك الله»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التعريف بالنفس<span class="item-hint">«معك [الاسم] مدير حسابك في رِواء»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">سؤال العميل عن حاله<span class="item-hint">«عساك بخير، كيف الأحوال؟»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التأكد أن الوقت مناسب<span class="item-hint">«وقتك يسمح؟ الله يعافيك»</span></div></div>
+</div>
+</div>
+<div class="section">
+<div class="section-head"><span class="section-icon">🍽️</span><span class="section-title">نقاط مكالمة Grubtech — Data Collection</span></div>
+<div class="items">
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">توضيح هدف المكالمة — جمع بيانات الربط مع Grubtech<span class="item-hint">«هدف تواصلنا اليوم نجمع معلومات عشان نربط نظامك مع Grubtech»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">إذا عميل جديد — رفع منتجاته في رواء أولاً قبل تسليمه الملف<span class="item-hint">«أول شي نرفع منتجاتك في رواء، وبعدها أعطيك الملف تكمله»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">إرسال ملف منتجات رواء للعميل وشرح الصفحات الثلاث<span class="item-hint">«بعتلك ملف منتجاتك الموجودة عندنا في رواء، فيه 3 صفحات: الصفحة الأولى لـStore ID، الثانية للمنيو، والثالثة للإضافات لو عندك»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شرح الصفحة الأولى — Store ID<span class="item-hint">«هذي الصفحة تعبّي فيها Store ID لكل تطبيق توصيل مشترك فيه، والتطبيقات غير المشترك فيها تتركها فاضية»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شرح الصفحة الثانية — المنيو<span class="item-hint">«هذي فيها منتجاتك جاهزة، تحتاج تضيف الصور على Drive والأسعار لكل تطبيق مشترك فيه»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شرح الصفحة الثالثة — الإضافات<span class="item-hint">«إذا عندك إضافات (Add-ons) على المنتجات، تعبّيها بهذي الصفحة بنفس طريقة المنيو»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تحديد موعد لاستلام الملف المكتمل<span class="item-hint">«متى تقدر تكمل الملف وترسله؟»</span></div></div>
+</div>
+</div>
+<div class="section">
+<div class="section-head"><span class="section-icon">✅</span><span class="section-title">الإغلاق</span><span class="section-badge">ثابت</span></div>
+<div class="items">
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التأكد أن كل شي واضح للعميل<span class="item-hint">«واضح كل شي؟ في أي شي محتاج توضيح؟»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">العميل شيك على رسالة الواتساب ورد عليها<span class="item-hint">«أرسلتلك رسالة واتساب، لو تتأكد وصلتك»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">«تحتاج مساعدة في أي شي ثاني؟»<span class="item-hint">«في أي شي ثاني أقدر أساعدك فيه؟»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تذكير بقنوات التواصل وأوقات الدوام<span class="item-hint">«تقدر تتواصل معنا أي وقت ----»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التحية والإغلاق الاحترافي<span class="item-hint">«في أمان الله»</span></div></div>
+</div>
+</div>
+<div class="after-call">
+<div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
+<div class="after-items">
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">أضف الـ Tag المناسب للمكالمة من قائمة Tags</span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Sentiment Main Reason / Sub Reason</span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث stage إلى المرحلة الصحيحة </span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج العميل موعد ثاني؟ <strong>لا تنسى التاسك 📅</strong></span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج متابعة مع قسم آخر؟ <strong>لا تنسى ترفع كيس 📋</strong></span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج تصعيد؟ <strong>لا تنسى ترسل لمديرك 🔺</strong></span></div>
+</div>
+</div>
+<button class="reset-btn" onclick="resetPanel('grubtech')">🔄 إعادة تعيين</button>
+<a class="file-card" href="https://fyousef-2023.github.io/Grubtech_CSM_Guide/" target="_blank">
+  <span>📘</span>
+  <span>لمزيد من المعلومات راجع دليل تطبيقات التوصيل</span>
+</a>
 </div>
 <!-- ══════════════════════════════════════════════
      NPS
@@ -624,102 +657,11 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 </a>
 </div>
 
-<!-- ══════════════════════════════════════════════
-     GRUBTECH
-══════════════════════════════════════════════ -->
-<div class="stage-panel" id="panel-grubtech">
-<div class="section">
-<div class="section-head"><span class="section-icon">👋</span><span class="section-title">الافتتاحية</span><span class="section-badge">ثابت</span></div>
-<div class="items">
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">السلام والترحيب باسم العميل<span class="item-hint">«السلام عليكم، حياك الله»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التعريف بالنفس<span class="item-hint">«معك [الاسم] مدير حسابك في رِواء»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">سؤال العميل عن حاله<span class="item-hint">«عساك بخير، كيف الأحوال؟»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التأكد أن الوقت مناسب<span class="item-hint">«وقتك يسمح؟ الله يعافيك»</span></div></div>
-</div>
-</div>
-<div class="section">
-<div class="section-head"><span class="section-icon">🍽️</span><span class="section-title">نقاط مكالمة Grubtech — Data Collection</span></div>
-<div class="items">
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">توضيح هدف المكالمة — جمع بيانات الربط مع Grubtech<span class="item-hint">«هدف تواصلنا اليوم نجمع معلومات عشان نربط نظامك مع Grubtech»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">إذا عميل جديد — رفع منتجاته في رواء أولاً قبل تسليمه الملف<span class="item-hint">«أول شي نرفع منتجاتك في رواء، وبعدها أعطيك الملف تكمله»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">إرسال ملف منتجات رواء للعميل وشرح الصفحات الثلاث<span class="item-hint">«بعتلك ملف منتجاتك الموجودة عندنا في رواء، فيه 3 صفحات: الصفحة الأولى لـStore ID، الثانية للمنيو، والثالثة للإضافات لو عندك»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شرح الصفحة الأولى — Store ID<span class="item-hint">«هذي الصفحة تعبّي فيها Store ID لكل تطبيق توصيل مشترك فيه، والتطبيقات غير المشترك فيها تتركها فاضية»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شرح الصفحة الثانية — المنيو<span class="item-hint">«هذي فيها منتجاتك جاهزة، تحتاج تضيف الصور على Drive والأسعار لكل تطبيق مشترك فيه»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شرح الصفحة الثالثة — الإضافات<span class="item-hint">«إذا عندك إضافات (Add-ons) على المنتجات، تعبّيها بهذي الصفحة بنفس طريقة المنيو»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تحديد موعد لاستلام الملف المكتمل<span class="item-hint">«متى تقدر تكمل الملف وترسله؟»</span></div></div>
-</div>
-</div>
-<div class="section">
-<div class="section-head"><span class="section-icon">✅</span><span class="section-title">الإغلاق</span><span class="section-badge">ثابت</span></div>
-<div class="items">
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التأكد أن كل شي واضح للعميل<span class="item-hint">«واضح كل شي؟ في أي شي محتاج توضيح؟»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">العميل شيك على رسالة الواتساب ورد عليها<span class="item-hint">«أرسلتلك رسالة واتساب، لو تتأكد وصلتك»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">«تحتاج مساعدة في أي شي ثاني؟»<span class="item-hint">«في أي شي ثاني أقدر أساعدك فيه؟»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تذكير بقنوات التواصل وأوقات الدوام<span class="item-hint">«تقدر تتواصل معنا أي وقت ----»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التحية والإغلاق الاحترافي<span class="item-hint">«في أمان الله»</span></div></div>
-</div>
-</div>
-<div class="after-call">
-<div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
-<div class="after-items">
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث stage إلى المرحلة الصحيحة </span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج العميل موعد ثاني؟ <strong>لا تنسى التاسك 📅</strong></span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج متابعة مع قسم آخر؟ <strong>لا تنسى ترفع كيس 📋</strong></span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج تصعيد؟ <strong>لا تنسى ترسل لمديرك 🔺</strong></span></div>
-</div>
-</div>
-<button class="reset-btn" onclick="resetPanel('grubtech')">🔄 إعادة تعيين</button>
-<a class="file-card" href="https://fyousef-2023.github.io/Grubtech_CSM_Guide/" target="_blank">
-  <span>📘</span>
-  <span>لمزيد من المعلومات راجع دليل تطبيقات التوصيل</span>
-</a>
-</div>
-<!-- ══════════════════════════════════════════════
-     QBR
-══════════════════════════════════════════════ -->
-<div class="stage-panel" id="panel-qbr">
-<div class="section">
-<div class="section-head"><span class="section-icon">🎙️</span><span class="section-title">الافتتاحية</span></div>
-<div class="items">
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">الترحيب باسم العميل<span class="item-hint">«السلام عليكم، حياك الله»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التعريف بالنفس والفريق<span class="item-hint">«معك [الاسم] مدير حسابك في رِواء»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">توضيح هدف المكالمة<span class="item-hint">«حاب آخذ دقيقة أتأكد إن تجربتك مع النظام ممتازة»</span></div></div>
-</div>
-</div>
-<div class="section">
-<div class="section-head"><span class="section-icon">📊</span><span class="section-title">أسئلة QBR الأساسية</span></div>
-<div class="items">
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تقديم السيناريو المناسب بناءً على Maturity Score<span class="item-hint">«بناءً على استخدامك، أنت في [المستوى كذا]»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تقييم الفريق على النظام من 10 — إذا أقل من 7 اسأل ليه؟<span class="item-hint">«لو تعطي النظام من 10؟ وإذا أقل من 7 ليه؟»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">سرعة النظام وسهولة الاستخدام مع الفريق<span class="item-hint">«الفريق لاحظ فرق في سرعة الشغل مع النظام؟»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">السؤال الرابع المخصص حسب نشاط العميل<span class="item-hint">«جرّبتوا ترسلون الفاتورة للعميل عبر الواتساب؟» (أو حسب النشاط)</span></div></div>
-</div>
-</div>
-<div class="section">
-<div class="section-head"><span class="section-icon">🔥</span><span class="section-title">الإغلاق</span></div>
-<div class="items">
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">عرض المساعدة المناسبة بناءً على ردود العميل<span class="item-hint">«نقدر نساعدك في [كذا]، تبي نرتب لك جلسة؟»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تذكير العميل بالتواصل مع مدير حسابه في أي وقت<span class="item-hint">«أنا مدير حسابك، تواصل معي بأي وقت»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">الإنصات الفعال والتعاطف طوال المكالمة<span class="item-hint">«كلامك مهم، خلني أسمع منك كامل»</span></div></div>
-</div>
-</div>
-<div class="after-call">
-<div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
-<div class="after-items">
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Sentiment واكتب Done</span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">ما رد العميل؟ أرسل رسالة Open CX — <strong>لا تنسى التاسك للأسبوع القادم 📅</strong></span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج متابعة مع قسم آخر؟ <strong>لا تنسى ترفع كيس 📋</strong></span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج تصعيد؟ <strong>لا تنسى ترسل لمديرك 🔺</strong></span></div>
-</div>
-</div>
-<button class="reset-btn" onclick="resetPanel('qbr')">🔄 إعادة تعيين</button>
-</div>
 </div><!-- /content -->
 <div class="toast" id="toast"></div>
 <div style="text-align:center; padding: 24px 16px 32px; font-size: 11px; color: #999; border-top: 1px solid #e5dde8; margin-top: 8px; font-family: 'Tajawal', sans-serif;">
   صادر عن قسم ضمان الجودة | Issued by the Quality Assurance Department<br>
-  CSM Call Checklist — V1 — Q2-2026
+  CSM Call Checklist — V1 — 2026
 </div>
 <script>
 var currentPanel = 'handover';
