@@ -135,7 +135,12 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <button class="tab" onclick="switchTab('grubtech',this)">🍽️ Grubtech</button>
 <button class="tab" onclick="switchTab('nps',this)">⭐ NPS</button>
 </div>
-<div class="content">
+<div class="content" style="padding-top:0;">
+<div class="section"><div class="reminders" style="padding-top:12px;">
+<div class="reminder info"><span class="reminder-icon">📞</span>أصبحت جميع المكالمات تتم عبر <strong>Open CX</strong>، إلا في الحالات التي يوجّه فيها قائد الفريق بإجراء الاتصال عبر إحدى قنوات الاتصال الأخرى المتوفرة (مثل Maqsam، 3CX، ...).</div>
+<div class="reminder info"><span class="reminder-icon">📲</span>رسائل الأتمتة على واتساب لم تعد تحتوي على روابط مباشرة لأي صفحة — أصبحت تحتوي فقط على رابط واحد يوجّه العميل لتحميل <strong>تطبيق مساعد</strong>، وكل الخطوات التالية تتم من داخله.</div>
+</div></div>
+
 <!-- ══════════════════════════════════════════════
      HANDOVER
 ══════════════════════════════════════════════ -->
@@ -155,7 +160,7 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">السؤال عن جاهزية النشاط<span class="item-hint">«النشاط جاهز ولا لسه قيد التجهيز؟»</span></div></div>
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">فهم نوع النشاط والمنتجات والفروع<span class="item-hint">«وش طبيعة نشاطك؟ عندك فروع؟»</span></div></div>
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">طلب تحميل تطبيق "مساعد" — مساعد رواء الذكي للتاجر (متوفر لأندرويد و iOS)<span class="item-hint">«بنحتاج منك تحمّل تطبيق "مساعد" على جوالك، متوفر أندرويد و iOS»</span></div></div>
-      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">توجيه العميل لرابطي التدريب ورفع المنتجات اللي رح يوصلوه على الواتساب<span class="item-hint">«بيوصلك عبر الواتساب رابط لجدولة التدريب ورابط لرفع منتجاتك » — ولو احتاج تحجز له تدريب مباشر أو ترسله تفاصيل أكثر عن المنتجات وقوالبها، اعمل ذلك</span></div></div>
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">توجيه العميل لمركز التهيئة (Getting Started Hub) داخل تطبيق مساعد لإتمام رفع المنتجات وحجز التدريب بنفسه<span class="item-hint">«افتح تطبيق مساعد وبتلاقي فيه مركز التهيئة — من خلاله ترفع منتجاتك وتحجز موعد التدريب بنفسك» — ولو احتاج توضيح أكثر عن خطوات رفع المنتجات أو قوالبها، اشرحها له</span></div></div>
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">إرسال قنوات التواصل الرسمية وأوقات الدوام<span class="item-hint">«أرسلتلك ع الواتس من رقمنا، اذا ممكن تتاكد وترد بأي شي »</span></div></div>
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تحديد موعد واضح للتواصل القادم<span class="item-hint">«نتواصل يوم [كذا] بنفس الوقت؟»</span></div></div>
     </div>
@@ -164,6 +169,7 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
     <div class="section-head"><span class="section-icon">💳</span><span class="section-title">RewaaPay — إذا عنده Deal مدفوعات</span></div>
     <div class="items">
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات ورفع مستنداته من خلال تطبيق مساعد لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">لو واجه العميل مشكلة أو تأخير مع جيديا بخصوص المستندات، اعرض عليه <strong>رِواء لايت</strong> كبديل<span class="item-hint">«تقدر تفعّل رِواء لايت وتكمل شغلك عادي، وما تحتاج جيديا خلاص»</span></div></div>
     </div>
   </div>
   <div class="section">
@@ -179,7 +185,6 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
   <div class="after-call">
     <div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
     <div class="after-items">
-      <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">أضف الـ Tag المناسب للمكالمة من قائمة Tags</span></div>
       <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
       <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Sentiment Main Reason / Sub Reason</span></div>
       <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Substage بناءً على نتيجة المكالمة</span></div>
@@ -195,6 +200,10 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
   <a class="file-card" href="https://fyousef-2023.github.io/CSM_Stages/" target="_blank">
   <span>🗺️</span>
   <span>لمعرفة تفاصيل هذه المرحلة راجع مصدر مراحل التفعيل</span>
+</a>
+  <a class="file-card" href="https://fyousef-2023.github.io/CSM-PORTAL/#getting-started-hub" target="_blank">
+  <span>🧭</span>
+  <span>مركز التهيئة (Getting Started Hub) في تطبيق مساعد</span>
 </a>
 </div>
 
@@ -214,7 +223,7 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
   <div class="section">
     <div class="section-head"><span class="section-icon">📦</span><span class="section-title">نقاط مرحلة Inventory Checkup</span></div>
     <div class="items">
-      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التحقق من وصول رابط رفع المنتجات <span class="item-hint">«وصلك رابط رفع المنتجات اللي أرسلناه على الواتس؟»</span></div></div>
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التأكد أن العميل وصل لمركز التهيئة (Getting Started Hub) داخل تطبيق مساعد وبدأ برفع منتجاته منه<span class="item-hint">«فتحت مركز التهيئة بتطبيق مساعد وبدأت ترفع منتجاتك منه؟»</span></div></div>
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">هل بدأ العميل برفع منتجاته؟ ما العوائق؟<span class="item-hint">«بدأت ترفع منتجاتك؟ في شي وقفك؟ لو تحتاج أي توضيح أنا موجود»</span></div></div>
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شرح طريقة إضافة الباركود والتكلفة<span class="item-hint">«الباركود في عمود SKU، والتكلفة مهمة للربحية»</span></div></div>
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">هل الأسعار شاملة الضريبة أم لا؟<span class="item-hint">«الأسعار شاملة الضريبة ولا بدونها؟»</span></div></div>
@@ -226,6 +235,7 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
     <div class="section-head"><span class="section-icon">💳</span><span class="section-title">RewaaPay — إذا عنده Deal مدفوعات</span></div>
     <div class="items">
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات ورفع مستنداته من خلال تطبيق مساعد لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">لو واجه العميل مشكلة أو تأخير مع جيديا بخصوص المستندات، اعرض عليه <strong>رِواء لايت</strong> كبديل<span class="item-hint">«تقدر تفعّل رِواء لايت وتكمل شغلك عادي، وما تحتاج جيديا خلاص»</span></div></div>
     </div>
   </div>
   <div class="section">
@@ -241,7 +251,6 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
   <div class="after-call">
     <div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
     <div class="after-items">
-      <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">أضف الـ Tag المناسب للمكالمة من قائمة Tags</span></div>
       <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
       <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Sentiment Main Reason / Sub Reason</span></div>
       <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Substage</span></div>
@@ -254,6 +263,10 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
   <a class="file-card" href="https://fyousef-2023.github.io/CSM_Stages/" target="_blank">
   <span>🗺️</span>
   <span>لمعرفة تفاصيل هذه المرحلة راجع مصدر مراحل التفعيل</span>
+</a>
+  <a class="file-card" href="https://fyousef-2023.github.io/CSM-PORTAL/#product-upload" target="_blank">
+  <span>📤</span>
+  <span>بطاقة رفع المنتجات في بوابة نجاح العملاء</span>
 </a>
 </div>
 
@@ -273,7 +286,7 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="section">
 <div class="section-head"><span class="section-icon">🎓</span><span class="section-title">نقاط مرحلة Training</span></div>
 <div class="items">
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تأكيد استلام العميل رابط التدريب<span class="item-hint">«وصلك رابط التدريب؟»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">تأكيد حجز العميل موعد التدريب بنفسه عبر مركز التهيئة في تطبيق مساعد<span class="item-hint">«قدرت تحجز موعد التدريب من مركز التهيئة بتطبيق مساعد؟»</span></div></div>
 <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">هل اكتمل التدريب؟ من حضر من الفريق؟<span class="item-hint">«اتدربتوا؟ كم شخص حضر من الفريق؟»</span></div></div>
 <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">هل عنده أسئلة بعد التدريب؟<span class="item-hint">«في شي ما اتضح بعد التدريب؟»</span></div></div>
 <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التأكد أن المنتجات رُفعت بشكل صحيح في النظام<span class="item-hint">«المنتجات اتضافت صح في النظام؟»</span></div></div>
@@ -284,6 +297,7 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
     <div class="section-head"><span class="section-icon">💳</span><span class="section-title">RewaaPay — إذا عنده Deal مدفوعات</span></div>
     <div class="items">
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات ورفع مستنداته من خلال تطبيق مساعد لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">لو واجه العميل مشكلة أو تأخير مع جيديا بخصوص المستندات، اعرض عليه <strong>رِواء لايت</strong> كبديل<span class="item-hint">«تقدر تفعّل رِواء لايت وتكمل شغلك عادي، وما تحتاج جيديا خلاص»</span></div></div>
     </div>
   </div>
 <div class="section">
@@ -299,7 +313,6 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="after-call">
 <div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
 <div class="after-items">
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">أضف الـ Tag المناسب للمكالمة من قائمة Tags</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Sentiment Main Reason / Sub Reason</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Substage</span></div>
@@ -312,6 +325,10 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
   <a class="file-card" href="https://fyousef-2023.github.io/CSM_Stages/" target="_blank">
   <span>🗺️</span>
   <span>لمعرفة تفاصيل هذه المرحلة راجع مصدر مراحل التفعيل</span>
+</a>
+  <a class="file-card" href="https://fyousef-2023.github.io/CSM-PORTAL/#training" target="_blank">
+  <span>🎓</span>
+  <span>بطاقة التدريب في بوابة نجاح العملاء</span>
 </a>
 </div>
 <!-- ══════════════════════════════════════════════
@@ -342,6 +359,7 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
     <div class="section-head"><span class="section-icon">💳</span><span class="section-title">RewaaPay — إذا عنده Deal مدفوعات</span></div>
     <div class="items">
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات ورفع مستنداته من خلال تطبيق مساعد لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">لو واجه العميل مشكلة أو تأخير مع جيديا بخصوص المستندات، اعرض عليه <strong>رِواء لايت</strong> كبديل<span class="item-hint">«تقدر تفعّل رِواء لايت وتكمل شغلك عادي، وما تحتاج جيديا خلاص»</span></div></div>
     </div>
   </div>
 <div class="section">
@@ -357,7 +375,6 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="after-call">
 <div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
 <div class="after-items">
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">أضف الـ Tag المناسب للمكالمة من قائمة Tags</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Sentiment Main Reason / Sub Reason</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Substage</span></div>
@@ -401,6 +418,7 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
     <div class="section-head"><span class="section-icon">💳</span><span class="section-title">RewaaPay — إذا عنده Deal مدفوعات</span></div>
     <div class="items">
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات ورفع مستنداته من خلال تطبيق مساعد لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">لو واجه العميل مشكلة أو تأخير مع جيديا بخصوص المستندات، اعرض عليه <strong>رِواء لايت</strong> كبديل<span class="item-hint">«تقدر تفعّل رِواء لايت وتكمل شغلك عادي، وما تحتاج جيديا خلاص»</span></div></div>
     </div>
   </div>
 <div class="section">
@@ -416,7 +434,6 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="after-call">
 <div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
 <div class="after-items">
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">أضف الـ Tag المناسب للمكالمة من قائمة Tags</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Sentiment Main Reason / Sub Reason</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Substage بناءً على وضع العميل الفعلي</span></div>
@@ -471,7 +488,6 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="after-call">
 <div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
 <div class="after-items">
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">أضف الـ Tag المناسب للمكالمة من قائمة Tags</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Sentiment Main Reason / Sub Reason</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Substage بناءً على استجابة العميل</span></div>
@@ -513,6 +529,7 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
     <div class="section-head"><span class="section-icon">💳</span><span class="section-title">RewaaPay — إذا الكيس يخص Deal مدفوعات</span></div>
     <div class="items">
       <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">شيك على الديل وشوف اسم Deal Owner — بلّغ العميل إن [اسم الـ Deal Owner] من جيديا رح يتواصل معه ع الواتساب ويطلب منه بعض المعلومات ورفع مستنداته من خلال تطبيق مساعد لإكمال الإجراءات البنكية، هالشي طبيعي لا يتردد يرد عليه ✅</div></div>
+      <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">لو واجه العميل مشكلة أو تأخير مع جيديا بخصوص المستندات، اعرض عليه <strong>رِواء لايت</strong> كبديل<span class="item-hint">«تقدر تفعّل رِواء لايت وتكمل شغلك عادي، وما تحتاج جيديا خلاص»</span></div></div>
     </div>
       </div>
 <div class="section">
@@ -528,7 +545,6 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="after-call">
 <div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
 <div class="after-items">
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">أضف الـ Tag المناسب للمكالمة من قائمة Tags</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Sentiment Main Reason / Sub Reason</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث حالة الكيس (Status) بشكل صحيح</span></div>
@@ -586,7 +602,6 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="after-call">
 <div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
 <div class="after-items">
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">أضف الـ Tag المناسب للمكالمة من قائمة Tags</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل Sentiment وملاحظات في CRM</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث Sentiment Main Reason / Sub Reason</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">حدّث stage إلى المرحلة الصحيحة </span></div>
@@ -651,7 +666,7 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="reminder warn"><span class="reminder-icon">📌</span>طلب ميزة؟ افتح <strong>Feature Request Ticket</strong> نيابةً عنه أولاً</div>
 </div></div>
 <button class="reset-btn" onclick="resetPanel('nps')">🔄 إعادة تعيين</button>
-  <a class="file-card" href="https://docs.google.com/document/d/1KqWFCuq4a_yS1yQZZy956dPUiQ71gbqn816GaMN3Jdo/edit?tab=t.0#heading=h.2gt4uk9n01mo" target="_blank">
+  <a class="file-card" href="https://docs.google.com/document/d/179YX3rN7KgJqCphXfyGv_W7XlpwNbHd0c-VZ1W4UF4A/edit?tab=t.0#heading=h.9khn88j15wtv" target="_blank">
   <span>📘</span>
   <span>لمزيد من المعلومات راجع دليل NPS </span>
 </a>
