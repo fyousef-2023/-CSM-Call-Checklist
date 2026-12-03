@@ -635,7 +635,7 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">الإشارة لتقييم NPS بأسلوب إيجابي<span class="item-hint">«شفنا تقييمك وحابين نفهم أكثر عشان نخدمك أحسن»</span></div></div>
 <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">الاستفسار عن سبب التقييم المنخفض بهدوء<span class="item-hint">«شو اللي خلاك تعطينا هالتقييم؟ نبي نفهم»</span></div></div>
 <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">الاستماع الكامل لمشاكل العميل دون مقاطعة<span class="item-hint">«خلني أسمع منك كامل، كلامك مهم»</span></div></div>
-<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">توثيق أسباب التقييم (Num_cases + Issue Type)<span class="item-hint">«بسجل كل اللي ذكرته عشان يوصل للفريق الصح»</span></div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">توثيق أسباب التقييم (No.of Cases + First/Second/Third Category)<span class="item-hint">«بسجل كل اللي ذكرته عشان يوصل للفريق الصح»</span></div></div>
 <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">التنسيق مع القسم المختص عند الحاجة (TSP / Hardware / RewaaPay)<span class="item-hint">«بحولها للفريق المختص وأتابع معك بأقرب وقت»</span></div></div>
 <div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">إغلاق الحلقة مع العميل — توضيح ما تم اتخاذه<span class="item-hint">«اللي تم بخصوص مشكلتك هو كذا، وهالخطوة القادمة»</span></div></div>
 </div>
@@ -654,10 +654,10 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
 <div class="after-items">
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل رابط محادثة Open CX في التذكرة</span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">عبّي الحقول: Num_cases + Issue Type + Issue Sub-Type</span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">اختر سبب الإغلاق المناسب من قائمة Closure</span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">غيّر حالة التذكرة إلى <strong>Done CSM - NPS</strong> ← انتظر 5 ثواني ← <strong>Resolved</strong></span></div>
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج متابعة مع قسم آخر؟ <strong>لا تنسى Department Follow-up 📋</strong></span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">في NPS Data، حدّد No.of Cases، واستكمل لكل مشكلة: First Category + Second Category + Third Category</span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">وثّق ملخص المعالجة في CSM Comment، واختر سبب الإغلاق المناسب من Closure</span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">غيّر Status مباشرة إلى الحالة المناسبة (<strong>Resolved</strong> أو <strong>Closed No Response</strong>) — لا توجد حالة وسيطة</span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">يحتاج متابعة مع قسم آخر؟ اختره من <strong>Department follow up</strong> 📋</span></div>
 </div>
 </div>
 <div class="section"><div class="reminders">
@@ -665,7 +665,7 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="reminder info"><span class="reminder-icon">💡</span>تقييم خطأ؟ أغلق بـ <strong>False Scoring</strong> ووثّق كلام العميل</div>
 </div></div>
 <div class="section"><div class="reminders">
-<div class="reminder warn"><span class="reminder-icon">⚠️</span>تنويه: حالات الاقتراح (Feature Request) التي تُفتح من NPS يصبح فيها الموظف نفسه هو الـ Case Owner، فتبقى عنده ولا تصل لأي جهة. يجري العمل حاليًا على ضبط هذا المسار.</div>
+<div class="reminder warn"><span class="reminder-icon">⚠️</span>تنويه: حالات الاقتراح (Feature Request) التي تُفتح في حساب العميل أثناء التعامل مع حالة NPS يصبح فيها الموظف نفسه هو الـ Case Owner، فتبقى عنده ولا تصل لأي جهة. يجري العمل حاليًا على ضبط هذا المسار.</div>
 </div></div>
 <div class="section">
 <div class="section-head"><span class="section-icon">📌</span><span class="section-title">خطوات فتح حالة اقتراح (Feature Request)</span></div>
