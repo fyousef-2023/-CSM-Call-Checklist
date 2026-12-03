@@ -91,11 +91,11 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 .after-text { font-size: 12.5px; color: rgba(255,255,255,.9); flex: 1; line-height: 1.5; }
 
 .reminders { padding: 10px 12px 12px; border-top: 1px solid var(--border); display: flex; flex-direction: column; gap: 8px; }
-.reminder { border-radius: 10px; padding: 9px 12px; font-size: 12px; font-weight: 600; display: flex; align-items: flex-start; gap: 8px; line-height: 1.5; }
+.reminder { border-radius: 10px; padding: 9px 12px; font-size: 12px; font-weight: 600; line-height: 1.6; overflow: hidden; }
 .reminder.warn  { background: #fff8ec; color: #7a5000; border: 1px solid #f5d07a; }
 .reminder.info  { background: var(--teal-l); color: var(--teal-d); border: 1px solid #a0e0e0; }
 .reminder.alert { background: #fdf0f0; color: #8a1a1a; border: 1px solid #f5a0a0; }
-.reminder-icon  { font-size: 14px; flex-shrink: 0; margin-top: 1px; }
+.reminder-icon  { font-size: 14px; float: right; margin-inline-start: 8px; margin-top: 1px; }
 
 .reset-btn { display: block; width: 100%; padding: 12px; background: var(--pur-l); border: 1.5px solid var(--border); border-radius: 10px; color: var(--purple); font-size: 13px; font-weight: 700; cursor: pointer; font-family: 'Tajawal', sans-serif; transition: background .2s; margin-top: 8px; }
 .reset-btn:hover { background: #e8d5e8; }
@@ -137,8 +137,8 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 </div>
 <div class="content" style="padding-top:0;">
 <div class="section"><div class="reminders" style="padding-top:12px;">
-<div class="reminder info"><span class="reminder-icon">📞</span>أصبحت جميع المكالمات تتم عبر <strong>Open CX</strong>، إلا في الحالات التي يوجّه فيها قائد الفريق بإجراء الاتصال عبر إحدى قنوات الاتصال الأخرى المتوفرة (مثل Maqsam، 3CX، ...).</div>
-<div class="reminder info"><span class="reminder-icon">📲</span>رسائل الأتمتة على واتساب لم تعد تحتوي على روابط مباشرة لأي صفحة — أصبحت تحتوي فقط على رابط واحد يوجّه العميل لتحميل <strong>تطبيق مساعد</strong>، وكل الخطوات التالية تتم من داخله.</div>
+<div class="reminder info"><span class="reminder-icon">📞</span>أصبحت جميع المكالمات تتم عبر <strong>Open CX</strong>، إلا بتوجيه من قائد الفريق لاستخدام قناة اتصال أخرى.</div>
+<div class="reminder info"><span class="reminder-icon">📲</span>رسائل الأتمتة على واتساب أصبحت تحتوي فقط على رابط لتحميل <strong>تطبيق مساعد</strong>، وبقية الخطوات تتم من داخله.</div>
 </div></div>
 
 <!-- ══════════════════════════════════════════════
@@ -653,7 +653,7 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 <div class="after-call">
 <div class="after-call-title">⚡ بعد المكالمة — لا تنسى</div>
 <div class="after-items">
-<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل ID مكالمة Maqsam في التذكرة</span></div>
+<div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">سجّل رابط محادثة Open CX في التذكرة</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">عبّي الحقول: Num_cases + Issue Type + Issue Sub-Type</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">اختر سبب الإغلاق المناسب من قائمة Closure</span></div>
 <div class="after-item" onclick="toggleAfter(this)"><div class="after-checkbox"></div><span class="after-text">غيّر حالة التذكرة إلى <strong>Done CSM - NPS</strong> ← انتظر 5 ثواني ← <strong>Resolved</strong></span></div>
@@ -661,10 +661,22 @@ body { font-family: 'Tajawal', sans-serif; background: var(--bg); color: #2a1a2e
 </div>
 </div>
 <div class="section"><div class="reminders">
-<div class="reminder alert"><span class="reminder-icon">⚠️</span>ما رد بعد محاولتين؟ أغلق بـ <strong>Not Reachable</strong></div>
+<div class="reminder alert"><span class="reminder-icon">⚠️</span>ما رد بعد ثلاث محاولات؟ أغلق بـ <strong>Not Reachable</strong></div>
 <div class="reminder info"><span class="reminder-icon">💡</span>تقييم خطأ؟ أغلق بـ <strong>False Scoring</strong> ووثّق كلام العميل</div>
-<div class="reminder warn"><span class="reminder-icon">📌</span>طلب ميزة؟ افتح <strong>Feature Request Ticket</strong> نيابةً عنه أولاً</div>
 </div></div>
+<div class="section"><div class="reminders">
+<div class="reminder warn"><span class="reminder-icon">⚠️</span>تنويه: حالات الاقتراح (Feature Request) التي تُفتح من NPS يصبح فيها الموظف نفسه هو الـ Case Owner، فتبقى عنده ولا تصل لأي جهة. يجري العمل حاليًا على ضبط هذا المسار.</div>
+</div></div>
+<div class="section">
+<div class="section-head"><span class="section-icon">📌</span><span class="section-title">خطوات فتح حالة اقتراح (Feature Request)</span></div>
+<div class="items">
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">افتح حالة منفصلة في CRM، واختر «اقتراح – Suggestion» في Case Type</div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">اربطها بالحساب/العميل المعني، واستكمل الحقول المطلوبة: العنوان، المنطقة المتاحة، الوصف، واحتياج العميل</div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">احفظ حالة الاقتراح، وانسخ رقمها أو رابطها</div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">ارجع لحالة NPS الأصلية، وأضف رقم أو رابط حالة الاقتراح في Notes</div></div>
+<div class="item" onclick="toggle(this)"><div class="checkbox"></div><div class="item-text">أبلغ العميل بالنتيجة، وثّق دليل التواصل، استكمل CSM Comment، واختر Feature Request في Closure، وغيّر Status إلى <strong>Resolved</strong>، ثم احفظ الحالة</div></div>
+</div>
+</div>
 <button class="reset-btn" onclick="resetPanel('nps')">🔄 إعادة تعيين</button>
   <a class="file-card" href="https://docs.google.com/document/d/179YX3rN7KgJqCphXfyGv_W7XlpwNbHd0c-VZ1W4UF4A/edit?tab=t.0#heading=h.9khn88j15wtv" target="_blank">
   <span>📘</span>
